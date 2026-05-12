@@ -30,18 +30,9 @@ AI is powered entirely by **OpenRouter** — no Lovable dependency needed.
 
 ## Deployment
 
-The app is built on TanStack Start + Cloudflare Workers.  
-Deploy with:
-```bash
-npx wrangler deploy
-```
-Make sure to set `OPENROUTER_API_KEY` in your Cloudflare Workers secrets:
-```bash
-npx wrangler secret put OPENROUTER_API_KEY
-```
+This version is prepared for **Vercel** with **Nitro**.
 
-## AI Model
-
-By default uses `openrouter/free` via OpenRouter.  
-Change it by setting `OPENROUTER_MODEL` in your environment to any model available on OpenRouter (for example `openrouter/free`, `openai/gpt-oss-20b:free`, or another model slug from OpenRouter).
-"# imtai09" 
+1. Connect the repository or upload the project to Vercel.
+2. Keep the build command as `npm run build`.
+3. Vercel will detect the Nitro output and serve the app with its server functions.
+"# imtai-adviso" 
